@@ -47,7 +47,16 @@ def column( table:list, col:int) -> list:
     column = []
     for i in range( 0, len( table)):
         column.append( table[i][col])
+        
     return column
+
+def pr_table( table:list)->None:
+    """ print the list of lists """
+    
+    for row in table:
+        for col in row:
+            print( f"{col:5}", end=" ")
+        print()
 
 
 def main():
@@ -55,10 +64,10 @@ def main():
     print( distance( 0, 0, 4, 3, "E"))
     print( distance( 0, 0, 4, 3, "M"))
     
-    table = [ [3,7,8], [12,9,11], [9,1,21], [5,4,3]]
+    table = [[3,7,8], [12,9,11], [9,1,21], [5,4,3]]
+    pr_table( table) 
         
     print( row( table, 2))
     print( column( table, 1))
     
 main()
-
